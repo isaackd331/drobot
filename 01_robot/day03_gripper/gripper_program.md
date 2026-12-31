@@ -39,7 +39,7 @@
         - Output : RG2-0 Width 80mm / 10N, DO01
     - 10 : Block Grasp
         - Input : DI10
-        - Output : RG2-0 Width 40mm / 15N, DO10
+        - Output : RG2-0 Width 35mm / 15N, DO10
     - 11 : Board Marker Grasp
         - Input : DI11
-        - Output : RG2-0 Width 20mm / 20N, DO11z
+        - Output : RG2-0 Width 30mm / 40N, DO11
